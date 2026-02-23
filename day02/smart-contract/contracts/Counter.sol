@@ -6,7 +6,7 @@ contract Counter {
     string public name = "bguiz"; // replace with any unique string
 
     function increment(uint256 num) external {
-        // value += num; // correct impl
-        value += num + 1; // wrong impl
+         value += num; // correct impl
+        // value += num + 1;  wrong impl
     }
 }
